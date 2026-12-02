@@ -12,6 +12,12 @@ Both modes use the same engine: fresh template copy → replace placeholders →
 
 ---
 
+## Architecture
+![Architecture](imgs/Architecture.png)
+
+
+---
+
 ## 1. Template analysis (what the bot looks for)
 
 Inspected with `python pptx_processor.py` (prints every text shape, run, font, size, alignment and box size):
