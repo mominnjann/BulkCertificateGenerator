@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+.pytest_cache/
+output/*
+!output/.gitkeep
+temp/*
+!temp/.gitkeep
+templates/uploads/*
+!templates/uploads/.gitkeep
