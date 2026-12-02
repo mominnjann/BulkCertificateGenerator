@@ -13,8 +13,8 @@ from database import Database
 from session_manager import SessionManager
 from validators import unique_filename
 
-TEMPLATE = BASE_DIR / "tests" / "fixtures" / "ieee_template.pptx"   # tests use the original IEEE template, independent of your own
-DESC = "For successfully participating in the IEEE Expert Talk on Novel SiC Devices for Next Generation Power Electronic Applications."
+TEMPLATE = BASE_DIR / "tests" / "fixtures" / "emplate.pptx"   # tests use the original template, independent of your own
+DESC = "For successfully participating in the  Expert Talk on Novel SiC Devices for Next Generation Power Electronic Applications."
 
 
 def office_available(cfg: Config) -> bool:
