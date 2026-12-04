@@ -127,7 +127,7 @@ This bot is for **one person**: everyone sets up their own bot (own token) and t
 Examples:
 ```
 /create_individual
-  -> description:  For successfully participating in the [EVENT NAME]...
+  -> description:  For successfully participating in the [EVENT NAME]....
   -> names:        Steve , Mother Teresa , Hawkins , Jensen Huang
 ```
 
